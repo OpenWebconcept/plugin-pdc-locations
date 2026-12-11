@@ -7,6 +7,7 @@ declare(strict_types=1);
  * Plugin URI:        https://www.openwebconcept.nl/
  * Description:       Plugin to attach locations to a PDC item.
  * Version:           3.2.3
+ * Requires Plugins:  cmb2, pdc-base
  * Author:            Yard Digital Agency
  * Author URI:        https://www.yard.nl/
  * License:           GPL-3.0

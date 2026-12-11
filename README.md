@@ -2,6 +2,15 @@
 
 This README documents whatever steps are necessary to get this plugin up and running.
 
+### Requirements ###
+
+The following plugins must be installed and active:
+
+* [CMB2](https://wordpress.org/plugins/cmb2/)
+* [OpenPDC Base](https://github.com/OpenWebconcept/plugin-pdc-base)
+
+Since version 4.0.0 Composer no longer installs CMB2 with this plugin, so the site has to require it itself.
+
 ### How do I get set up? ###
 
 * Unzip and/or move all files to the /wp-content/plugins/pdc-locations directory

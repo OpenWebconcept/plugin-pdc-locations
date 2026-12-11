@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## Version 4.0.0
+
+- Breaking: drop the `cmb2/cmb2` Composer requirement; sites must require CMB2 themselves
+- Chore: declare CMB2 and OpenPDC Base in the `Requires Plugins` plugin header
+
 ## Version 3.2.3
 
 - Refactor: clean up package dependencies

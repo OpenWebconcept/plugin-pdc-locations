@@ -76,7 +76,7 @@ class OpeningHours
      *
      * @return mixed
      */
-    protected function dotNotation(string $key, string $default = null)
+    protected function dotNotation(string $key, ?string $default = null)
     {
         $current = $this->data;
         $p       = strtok($key, '.');

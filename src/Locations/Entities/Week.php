@@ -8,7 +8,7 @@ class Week
 {
     protected array $days = [];
 
-    public function addDay(string $name = '', Day $day): void
+    public function addDay(string $name, Day $day): void
     {
         $this->days[$name][] = $day;
     }

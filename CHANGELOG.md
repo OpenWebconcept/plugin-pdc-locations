@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## Version 2.3.4
+
+- Fix: resolve PHP 8 deprecations.
+
 ## Version 2.3.3
 
 - Fix: retrieval of current day name inside OpeningHours class.

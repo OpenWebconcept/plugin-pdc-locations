@@ -83,11 +83,7 @@ class Timeslot
 
     public function isOpenBetween(DateTime $time): bool
     {
-        if (false === $this->getOpenTime()) {
-            return false;
-        }
-
-        if (false === $this->getClosedTime()) {
+        if (! $this->getOpenTime() || ! $this->getClosedTime()) {
             return false;
         }
 

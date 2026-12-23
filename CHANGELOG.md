@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## Version 2.3.5
+
+- Fix: fatal error when a timeslot has no open or closed time.
+
 ## Version 2.3.4
 
 - Fix: resolve PHP 8 deprecations.
